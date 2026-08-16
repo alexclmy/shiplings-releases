@@ -9,7 +9,7 @@ here.
 
 **[Download the latest version](https://github.com/alexclmy/shiplings-releases/releases/latest/download/Shiplings.dmg)**
 
-Requires macOS 14 or later, Apple silicon or Intel. The build is signed with a
+Requires macOS 14 or later, on an Apple silicon Mac. Intel is not supported. The build is signed with a
 Developer ID and notarised by Apple, so it opens without a warning.
 
 Once installed, Shiplings keeps itself up to date. You will not need to come
